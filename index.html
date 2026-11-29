@@ -2,6 +2,11 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<script>
+// Visitantes cujo navegador não está em português vão para a versão em inglês.
+try{var l=(navigator.language||'').toLowerCase();
+if(l.indexOf('pt')!==0&&location.search.indexOf('lang=pt')<0)location.replace('en/'+location.hash);}catch(x){}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amauri Vetore · Livros de programação para o ensino técnico</title>
 <meta name="description" content="Professor e autor de livros de programação para o ensino técnico: Python, C++, Java, SQL, Inteligência Artificial, Automação com IA, Arduino, Estruturas de Dados e Flask. Código testado, seção Depurando e Guia do Professor.">
